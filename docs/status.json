@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-02T23:46:50.829Z",
+  "lastRun": "2026-12-03T00:02:21.151Z",
   "lastSuccess": "2026-12-01T14:48:19+00:00",
-  "lastFailure": "2026-12-02T23:46:50.829Z",
+  "lastFailure": "2026-12-03T00:02:21.151Z",
   "history": [
     {
       "date": "2026-11-10",
@@ -186,9 +186,29 @@
       "failed": 2,
       "total": 13,
       "fixedCount": 0
+    },
+    {
+      "date": "2026-12-03",
+      "ok": 0,
+      "noop": 11,
+      "failed": 2,
+      "total": 13,
+      "fixedCount": 0
     }
   ],
   "events": [
+    {
+      "time": "2026-12-03T00:02:21.151Z",
+      "type": "error",
+      "domain": "vortexinvestcapital.online",
+      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
+    },
+    {
+      "time": "2026-12-03T00:02:21.151Z",
+      "type": "error",
+      "domain": "account.novagrowthfund.com",
+      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
+    },
     {
       "time": "2026-12-02T23:46:50.829Z",
       "type": "error",
@@ -773,18 +793,6 @@
     },
     {
       "time": "2026-12-02T12:31:47.350Z",
-      "type": "error",
-      "domain": "vortexinvestcapital.online",
-      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
-    },
-    {
-      "time": "2026-12-02T12:31:47.350Z",
-      "type": "error",
-      "domain": "account.novagrowthfund.com",
-      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
-    },
-    {
-      "time": "2026-12-02T12:16:48.098Z",
       "type": "error",
       "domain": "vortexinvestcapital.online",
       "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
