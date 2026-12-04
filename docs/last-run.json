@@ -1,24 +1,30 @@
 {
-  "timestamp": "2026-12-04T15:33:30.719Z",
+  "timestamp": "2026-12-04T15:47:07.802Z",
   "mode": "live",
   "manualCount": 0,
   "summary": {
     "total": 13,
     "ok": 0,
-    "noop": 10,
+    "noop": 11,
     "would_update": 0,
     "no_address_fields": 0,
-    "failed": 3
+    "failed": 2
   },
   "domains": [
     {
       "name": "shreembank.com",
-      "status": "error",
-      "template": "unknown",
+      "status": "noop",
+      "template": "standard",
       "changes": {},
-      "skippedInactive": [],
-      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://shreembank.com/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n",
-      "durationMs": 43409
+      "skippedInactive": [
+        "BTC",
+        "ETH",
+        "USDC",
+        "BNB",
+        "XRP"
+      ],
+      "error": null,
+      "durationMs": 3604
     },
     {
       "name": "business.bet",
@@ -32,7 +38,7 @@
         "XRP"
       ],
       "error": null,
-      "durationMs": 4382
+      "durationMs": 3816
     },
     {
       "name": "venosmarket.com",
@@ -47,7 +53,7 @@
         "USDT"
       ],
       "error": null,
-      "durationMs": 815
+      "durationMs": 881
     },
     {
       "name": "account.agencybroker.ca",
@@ -59,7 +65,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 1445
+      "durationMs": 784
     },
     {
       "name": "partner.powerpire.com",
@@ -68,7 +74,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": null,
-      "durationMs": 4933
+      "durationMs": 1726
     },
     {
       "name": "account.novagrowthfund.com",
@@ -77,7 +83,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 11039
+      "durationMs": 10635
     },
     {
       "name": "vortexinvestcapital.online",
@@ -86,7 +92,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 10429
+      "durationMs": 10198
     },
     {
       "name": "cypx.capital",
@@ -99,7 +105,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 3135
+      "durationMs": 2764
     },
     {
       "name": "novioncapital.app",
@@ -112,7 +118,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 1012
+      "durationMs": 702
     },
     {
       "name": "vyrotrader.com",
@@ -124,7 +130,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 1062
+      "durationMs": 842
     },
     {
       "name": "coinmatrfx.com",
@@ -136,7 +142,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 3595
+      "durationMs": 2650
     },
     {
       "name": "blocktellex.com",
@@ -150,7 +156,7 @@
         "USDT"
       ],
       "error": null,
-      "durationMs": 6757
+      "durationMs": 8043
     },
     {
       "name": "bitscrest.com",
@@ -159,7 +165,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": null,
-      "durationMs": 1893
+      "durationMs": 1289
     }
   ]
 }
