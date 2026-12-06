@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-06T15:31:53.040Z",
+  "lastRun": "2026-12-06T15:46:42.858Z",
   "lastSuccess": "2026-12-01T14:48:19+00:00",
-  "lastFailure": "2026-12-06T15:31:53.040Z",
+  "lastFailure": "2026-12-06T15:46:42.858Z",
   "history": [
     {
       "date": "2026-11-10",
@@ -222,6 +222,18 @@
   ],
   "events": [
     {
+      "time": "2026-12-06T15:46:42.858Z",
+      "type": "error",
+      "domain": "vortexinvestcapital.online",
+      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
+    },
+    {
+      "time": "2026-12-06T15:46:42.858Z",
+      "type": "error",
+      "domain": "account.novagrowthfund.com",
+      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
+    },
+    {
       "time": "2026-12-06T15:31:53.040Z",
       "type": "error",
       "domain": "vortexinvestcapital.online",
@@ -805,18 +817,6 @@
     },
     {
       "time": "2026-12-06T04:16:45.190Z",
-      "type": "error",
-      "domain": "account.novagrowthfund.com",
-      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
-    },
-    {
-      "time": "2026-12-06T04:01:47.424Z",
-      "type": "error",
-      "domain": "vortexinvestcapital.online",
-      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
-    },
-    {
-      "time": "2026-12-06T04:01:47.424Z",
       "type": "error",
       "domain": "account.novagrowthfund.com",
       "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
