@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-06T02:04:16.340Z",
+  "timestamp": "2026-12-06T02:16:45.786Z",
   "mode": "live",
   "manualCount": 0,
   "summary": {
     "total": 13,
     "ok": 0,
-    "noop": 8,
+    "noop": 11,
     "would_update": 0,
     "no_address_fields": 0,
-    "failed": 5
+    "failed": 2
   },
   "domains": [
     {
@@ -24,7 +24,7 @@
         "XRP"
       ],
       "error": null,
-      "durationMs": 9861
+      "durationMs": 2631
     },
     {
       "name": "business.bet",
@@ -38,16 +38,22 @@
         "XRP"
       ],
       "error": null,
-      "durationMs": 2961
+      "durationMs": 2468
     },
     {
       "name": "venosmarket.com",
-      "status": "error",
-      "template": "unknown",
+      "status": "noop",
+      "template": "standard",
       "changes": {},
-      "skippedInactive": [],
-      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://venosmarket.com/dashboard/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n",
-      "durationMs": 60068
+      "skippedInactive": [
+        "BTC",
+        "ETH",
+        "USDC",
+        "BNB",
+        "USDT"
+      ],
+      "error": null,
+      "durationMs": 958
     },
     {
       "name": "account.agencybroker.ca",
@@ -59,16 +65,16 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 1275
+      "durationMs": 1029
     },
     {
       "name": "partner.powerpire.com",
-      "status": "error",
-      "template": "unknown",
+      "status": "noop",
+      "template": "standard",
       "changes": {},
       "skippedInactive": [],
-      "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 10909
+      "error": null,
+      "durationMs": 1490
     },
     {
       "name": "account.novagrowthfund.com",
@@ -76,8 +82,8 @@
       "template": "unknown",
       "changes": {},
       "skippedInactive": [],
-      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.account.novagrowthfund.com/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n",
-      "durationMs": 60090
+      "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
+      "durationMs": 10442
     },
     {
       "name": "vortexinvestcapital.online",
@@ -86,7 +92,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 10167
+      "durationMs": 10390
     },
     {
       "name": "cypx.capital",
@@ -99,7 +105,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 3122
+      "durationMs": 3659
     },
     {
       "name": "novioncapital.app",
@@ -112,7 +118,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 655
+      "durationMs": 1015
     },
     {
       "name": "vyrotrader.com",
@@ -124,16 +130,19 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 869
+      "durationMs": 1167
     },
     {
       "name": "coinmatrfx.com",
-      "status": "error",
-      "template": "unknown",
+      "status": "noop",
+      "template": "standard",
       "changes": {},
-      "skippedInactive": [],
-      "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 10995
+      "skippedInactive": [
+        "USDC",
+        "BNB"
+      ],
+      "error": null,
+      "durationMs": 2439
     },
     {
       "name": "blocktellex.com",
@@ -147,7 +156,7 @@
         "USDT"
       ],
       "error": null,
-      "durationMs": 5383
+      "durationMs": 3941
     },
     {
       "name": "bitscrest.com",
@@ -156,7 +165,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": null,
-      "durationMs": 1178
+      "durationMs": 1661
     }
   ]
 }
