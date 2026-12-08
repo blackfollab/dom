@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-08T19:01:48.401Z",
+  "timestamp": "2026-12-08T19:18:33.204Z",
   "mode": "live",
   "manualCount": 0,
   "summary": {
     "total": 13,
-    "ok": 0,
-    "noop": 10,
+    "ok": 1,
+    "noop": 8,
     "would_update": 0,
     "no_address_fields": 0,
-    "failed": 3
+    "failed": 4
   },
   "domains": [
     {
@@ -24,7 +24,7 @@
         "XRP"
       ],
       "error": null,
-      "durationMs": 2033
+      "durationMs": 2737
     },
     {
       "name": "business.bet",
@@ -38,22 +38,16 @@
         "XRP"
       ],
       "error": null,
-      "durationMs": 4207
+      "durationMs": 4608
     },
     {
       "name": "venosmarket.com",
-      "status": "noop",
-      "template": "standard",
+      "status": "error",
+      "template": "unknown",
       "changes": {},
-      "skippedInactive": [
-        "BTC",
-        "ETH",
-        "USDC",
-        "BNB",
-        "USDT"
-      ],
-      "error": null,
-      "durationMs": 908
+      "skippedInactive": [],
+      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://venosmarket.com/dashboard/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n",
+      "durationMs": 60077
     },
     {
       "name": "account.agencybroker.ca",
@@ -65,7 +59,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 943
+      "durationMs": 833
     },
     {
       "name": "partner.powerpire.com",
@@ -74,7 +68,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 10384
+      "durationMs": 10391
     },
     {
       "name": "account.novagrowthfund.com",
@@ -82,8 +76,8 @@
       "template": "unknown",
       "changes": {},
       "skippedInactive": [],
-      "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 11028
+      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.account.novagrowthfund.com/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n",
+      "durationMs": 60075
     },
     {
       "name": "vortexinvestcapital.online",
@@ -92,7 +86,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n",
-      "durationMs": 246
+      "durationMs": 200
     },
     {
       "name": "cypx.capital",
@@ -105,7 +99,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 2365
+      "durationMs": 2636
     },
     {
       "name": "novioncapital.app",
@@ -118,19 +112,23 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 1024
+      "durationMs": 777
     },
     {
       "name": "vyrotrader.com",
-      "status": "noop",
+      "status": "ok",
       "template": "standard",
-      "changes": {},
+      "changes": {
+        "BTC": "bc1qjtdvx90dkt72zpwq5a86tpgh4tg6vhhcc7z7k6",
+        "ETH": "0x7871f15E8E01D2c27b9e2f3db6549A15a3f2f3AB",
+        "USDT": "TW1skYV12dJbmnQ5MMVgdch7sJUh8ixRwS"
+      },
       "skippedInactive": [
         "USDC",
         "BNB"
       ],
       "error": null,
-      "durationMs": 1032
+      "durationMs": 1666
     },
     {
       "name": "coinmatrfx.com",
@@ -142,7 +140,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 2562
+      "durationMs": 2691
     },
     {
       "name": "blocktellex.com",
@@ -156,7 +154,7 @@
         "USDT"
       ],
       "error": null,
-      "durationMs": 2921
+      "durationMs": 2648
     },
     {
       "name": "bitscrest.com",
@@ -165,7 +163,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": null,
-      "durationMs": 1716
+      "durationMs": 1407
     }
   ]
 }
