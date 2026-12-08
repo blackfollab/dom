@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-08T16:31:44.938Z",
+  "timestamp": "2026-12-08T16:46:52.016Z",
   "mode": "live",
   "manualCount": 0,
   "summary": {
     "total": 13,
     "ok": 0,
-    "noop": 11,
+    "noop": 10,
     "would_update": 0,
     "no_address_fields": 0,
-    "failed": 2
+    "failed": 3
   },
   "domains": [
     {
@@ -24,7 +24,7 @@
         "XRP"
       ],
       "error": null,
-      "durationMs": 2472
+      "durationMs": 2863
     },
     {
       "name": "business.bet",
@@ -38,7 +38,7 @@
         "XRP"
       ],
       "error": null,
-      "durationMs": 4998
+      "durationMs": 3282
     },
     {
       "name": "venosmarket.com",
@@ -53,7 +53,7 @@
         "USDT"
       ],
       "error": null,
-      "durationMs": 926
+      "durationMs": 1103
     },
     {
       "name": "account.agencybroker.ca",
@@ -65,18 +65,16 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 991
+      "durationMs": 880
     },
     {
       "name": "partner.powerpire.com",
-      "status": "noop",
-      "template": "standard",
+      "status": "error",
+      "template": "unknown",
       "changes": {},
-      "skippedInactive": [
-        "XRP"
-      ],
-      "error": null,
-      "durationMs": 1495
+      "skippedInactive": [],
+      "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
+      "durationMs": 10386
     },
     {
       "name": "account.novagrowthfund.com",
@@ -85,7 +83,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 11047
+      "durationMs": 10612
     },
     {
       "name": "vortexinvestcapital.online",
@@ -94,7 +92,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n",
-      "durationMs": 247
+      "durationMs": 229
     },
     {
       "name": "cypx.capital",
@@ -107,7 +105,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 2499
+      "durationMs": 2854
     },
     {
       "name": "novioncapital.app",
@@ -120,7 +118,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 995
+      "durationMs": 846
     },
     {
       "name": "vyrotrader.com",
@@ -132,7 +130,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 1231
+      "durationMs": 944
     },
     {
       "name": "coinmatrfx.com",
@@ -144,7 +142,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 2920
+      "durationMs": 2623
     },
     {
       "name": "blocktellex.com",
@@ -158,7 +156,7 @@
         "USDT"
       ],
       "error": null,
-      "durationMs": 8292
+      "durationMs": 10146
     },
     {
       "name": "bitscrest.com",
@@ -167,7 +165,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": null,
-      "durationMs": 1513
+      "durationMs": 1355
     }
   ]
 }
