@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-08T05:16:08.035Z",
+  "lastRun": "2026-12-08T05:17:46.641Z",
   "lastSuccess": "2026-12-01T14:48:19+00:00",
-  "lastFailure": "2026-12-08T05:16:08.035Z",
+  "lastFailure": "2026-12-08T05:17:46.641Z",
   "history": [
     {
       "date": "2026-11-10",
@@ -238,13 +238,13 @@
   ],
   "events": [
     {
-      "time": "2026-12-08T05:16:08.035Z",
+      "time": "2026-12-08T05:17:46.641Z",
       "type": "error",
       "domain": "vortexinvestcapital.online",
       "details": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
     },
     {
-      "time": "2026-12-08T05:16:08.035Z",
+      "time": "2026-12-08T05:17:46.641Z",
       "type": "error",
       "domain": "account.novagrowthfund.com",
       "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
