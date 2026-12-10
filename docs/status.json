@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-10T04:16:31.331Z",
+  "lastRun": "2026-12-10T04:31:41.812Z",
   "lastSuccess": "2026-12-01T14:48:19+00:00",
-  "lastFailure": "2026-12-10T04:16:31.331Z",
+  "lastFailure": "2026-12-10T04:31:41.812Z",
   "history": [
     {
       "date": "2026-11-11",
@@ -245,6 +245,30 @@
     }
   ],
   "events": [
+    {
+      "time": "2026-12-10T04:31:41.812Z",
+      "type": "change",
+      "domain": "vyrotrader.com",
+      "details": "Fixed: BTC, ETH, USDT"
+    },
+    {
+      "time": "2026-12-10T04:31:41.812Z",
+      "type": "error",
+      "domain": "vortexinvestcapital.online",
+      "details": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "time": "2026-12-10T04:31:41.812Z",
+      "type": "error",
+      "domain": "account.novagrowthfund.com",
+      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
+    },
+    {
+      "time": "2026-12-10T04:31:41.812Z",
+      "type": "error",
+      "domain": "partner.powerpire.com",
+      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
+    },
     {
       "time": "2026-12-10T04:16:31.331Z",
       "type": "change",
@@ -820,30 +844,6 @@
       "type": "error",
       "domain": "cypx.capital",
       "details": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cypx.capital/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "time": "2026-12-09T22:33:47.552Z",
-      "type": "error",
-      "domain": "vortexinvestcapital.online",
-      "details": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "time": "2026-12-09T22:33:47.552Z",
-      "type": "error",
-      "domain": "account.novagrowthfund.com",
-      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
-    },
-    {
-      "time": "2026-12-09T22:33:47.552Z",
-      "type": "error",
-      "domain": "partner.powerpire.com",
-      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
-    },
-    {
-      "time": "2026-12-09T22:18:44.984Z",
-      "type": "error",
-      "domain": "blocktellex.com",
-      "details": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://login.blocktellex.com/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
     }
   ],
   "domainStats": {
@@ -893,8 +893,8 @@
       "lastError": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
     },
     "vyrotrader.com": {
-      "totalChanges": 382,
-      "lastChanged": "2026-12-10T04:16:31.331Z",
+      "totalChanges": 385,
+      "lastChanged": "2026-12-10T04:31:41.812Z",
       "lastError": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
     },
     "coinmatrfx.com": {
