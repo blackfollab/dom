@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-11T02:01:51.392Z",
+  "lastRun": "2026-12-11T02:16:49.749Z",
   "lastSuccess": "2026-12-01T14:48:19+00:00",
-  "lastFailure": "2026-12-11T02:01:51.392Z",
+  "lastFailure": "2026-12-11T02:16:49.749Z",
   "history": [
     {
       "date": "2026-11-12",
@@ -245,6 +245,24 @@
     }
   ],
   "events": [
+    {
+      "time": "2026-12-11T02:16:49.749Z",
+      "type": "error",
+      "domain": "vortexinvestcapital.online",
+      "details": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "time": "2026-12-11T02:16:49.749Z",
+      "type": "error",
+      "domain": "account.novagrowthfund.com",
+      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
+    },
+    {
+      "time": "2026-12-11T02:16:49.749Z",
+      "type": "error",
+      "domain": "partner.powerpire.com",
+      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
+    },
     {
       "time": "2026-12-11T02:01:51.392Z",
       "type": "error",
@@ -825,24 +843,6 @@
       "time": "2026-12-10T20:16:47.328Z",
       "type": "error",
       "domain": "partner.powerpire.com",
-      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
-    },
-    {
-      "time": "2026-12-10T20:01:54.140Z",
-      "type": "change",
-      "domain": "vyrotrader.com",
-      "details": "Fixed: BTC, ETH, USDT"
-    },
-    {
-      "time": "2026-12-10T20:01:54.140Z",
-      "type": "error",
-      "domain": "vortexinvestcapital.online",
-      "details": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "time": "2026-12-10T20:01:54.140Z",
-      "type": "error",
-      "domain": "account.novagrowthfund.com",
       "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
     }
   ],
