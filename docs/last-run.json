@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T01:31:35.968Z",
+  "timestamp": "2026-12-12T01:46:28.295Z",
   "mode": "live",
   "manualCount": 0,
   "summary": {
@@ -24,7 +24,7 @@
         "XRP"
       ],
       "error": null,
-      "durationMs": 2728
+      "durationMs": 2142
     },
     {
       "name": "business.bet",
@@ -38,7 +38,7 @@
         "XRP"
       ],
       "error": null,
-      "durationMs": 3750
+      "durationMs": 3250
     },
     {
       "name": "venosmarket.com",
@@ -53,7 +53,7 @@
         "USDT"
       ],
       "error": null,
-      "durationMs": 777
+      "durationMs": 846
     },
     {
       "name": "account.agencybroker.ca",
@@ -65,7 +65,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 1213
+      "durationMs": 1169
     },
     {
       "name": "partner.powerpire.com",
@@ -74,7 +74,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 10648
+      "durationMs": 10645
     },
     {
       "name": "vortexinvestcapital.online",
@@ -83,7 +83,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": "page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n",
-      "durationMs": 463
+      "durationMs": 452
     },
     {
       "name": "cypx.capital",
@@ -96,7 +96,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 1835
+      "durationMs": 2644
     },
     {
       "name": "novioncapital.app",
@@ -109,7 +109,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 1092
+      "durationMs": 1062
     },
     {
       "name": "vyrotrader.com",
@@ -121,7 +121,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 1347
+      "durationMs": 1133
     },
     {
       "name": "coinmatrfx.com",
@@ -133,7 +133,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 2791
+      "durationMs": 2647
     },
     {
       "name": "blocktellex.com",
@@ -147,7 +147,7 @@
         "USDT"
       ],
       "error": null,
-      "durationMs": 1990
+      "durationMs": 2200
     },
     {
       "name": "bitscrest.com",
@@ -156,7 +156,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": null,
-      "durationMs": 1582
+      "durationMs": 1759
     }
   ]
 }
