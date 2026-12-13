@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-13T08:32:41.324Z",
+  "lastRun": "2026-12-13T08:34:33.425Z",
   "lastSuccess": "2026-12-01T14:48:19+00:00",
-  "lastFailure": "2026-12-13T08:32:41.324Z",
+  "lastFailure": "2026-12-13T08:34:33.425Z",
   "history": [
     {
       "date": "2026-11-14",
@@ -238,30 +238,24 @@
     {
       "date": "2026-12-13",
       "ok": 0,
-      "noop": 9,
-      "failed": 3,
+      "noop": 10,
+      "failed": 2,
       "total": 12,
       "fixedCount": 0
     }
   ],
   "events": [
     {
-      "time": "2026-12-13T08:32:41.324Z",
+      "time": "2026-12-13T08:34:33.425Z",
       "type": "error",
       "domain": "vortexinvestcapital.online",
       "details": "page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
     },
     {
-      "time": "2026-12-13T08:32:41.324Z",
+      "time": "2026-12-13T08:34:33.425Z",
       "type": "error",
       "domain": "partner.powerpire.com",
       "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
-    },
-    {
-      "time": "2026-12-13T08:32:41.324Z",
-      "type": "error",
-      "domain": "venosmarket.com",
-      "details": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://venosmarket.com/dashboard/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
     },
     {
       "time": "2026-12-13T08:16:26.537Z",
@@ -844,6 +838,12 @@
       "type": "error",
       "domain": "vortexinvestcapital.online",
       "details": "page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "time": "2026-12-12T21:01:53.119Z",
+      "type": "error",
+      "domain": "partner.powerpire.com",
+      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
     }
   ],
   "domainStats": {
