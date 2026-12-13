@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-13T12:46:35.656Z",
+  "timestamp": "2026-12-13T13:02:18.397Z",
   "mode": "live",
   "manualCount": 0,
   "summary": {
     "total": 12,
     "ok": 0,
-    "noop": 10,
+    "noop": 6,
     "would_update": 0,
     "no_address_fields": 0,
-    "failed": 2
+    "failed": 6
   },
   "domains": [
     {
@@ -24,7 +24,7 @@
         "XRP"
       ],
       "error": null,
-      "durationMs": 1964
+      "durationMs": 3009
     },
     {
       "name": "business.bet",
@@ -38,7 +38,7 @@
         "XRP"
       ],
       "error": null,
-      "durationMs": 2728
+      "durationMs": 3797
     },
     {
       "name": "venosmarket.com",
@@ -53,19 +53,16 @@
         "USDT"
       ],
       "error": null,
-      "durationMs": 956
+      "durationMs": 991
     },
     {
       "name": "account.agencybroker.ca",
-      "status": "noop",
-      "template": "standard",
+      "status": "error",
+      "template": "unknown",
       "changes": {},
-      "skippedInactive": [
-        "USDC",
-        "BNB"
-      ],
-      "error": null,
-      "durationMs": 1123
+      "skippedInactive": [],
+      "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
+      "durationMs": 10307
     },
     {
       "name": "partner.powerpire.com",
@@ -74,7 +71,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 10715
+      "durationMs": 10860
     },
     {
       "name": "vortexinvestcapital.online",
@@ -83,7 +80,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": "page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n",
-      "durationMs": 521
+      "durationMs": 596
     },
     {
       "name": "cypx.capital",
@@ -96,32 +93,25 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 2920
+      "durationMs": 4523
     },
     {
       "name": "novioncapital.app",
-      "status": "noop",
-      "template": "standard",
+      "status": "error",
+      "template": "unknown",
       "changes": {},
-      "skippedInactive": [
-        "ETH",
-        "USDC",
-        "BNB"
-      ],
-      "error": null,
-      "durationMs": 1005
+      "skippedInactive": [],
+      "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
+      "durationMs": 10327
     },
     {
       "name": "vyrotrader.com",
-      "status": "noop",
-      "template": "standard",
+      "status": "error",
+      "template": "unknown",
       "changes": {},
-      "skippedInactive": [
-        "USDC",
-        "BNB"
-      ],
-      "error": null,
-      "durationMs": 1126
+      "skippedInactive": [],
+      "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
+      "durationMs": 10293
     },
     {
       "name": "coinmatrfx.com",
@@ -133,7 +123,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 2972
+      "durationMs": 4406
     },
     {
       "name": "blocktellex.com",
@@ -147,16 +137,16 @@
         "USDT"
       ],
       "error": null,
-      "durationMs": 7079
+      "durationMs": 4033
     },
     {
       "name": "bitscrest.com",
-      "status": "noop",
-      "template": "standard",
+      "status": "error",
+      "template": "unknown",
       "changes": {},
       "skippedInactive": [],
-      "error": null,
-      "durationMs": 1705
+      "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
+      "durationMs": 10330
     }
   ]
 }
