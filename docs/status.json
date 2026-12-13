@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-13T12:16:41.395Z",
+  "lastRun": "2026-12-13T12:32:09.953Z",
   "lastSuccess": "2026-12-01T14:48:19+00:00",
-  "lastFailure": "2026-12-13T12:16:41.395Z",
+  "lastFailure": "2026-12-13T12:32:09.953Z",
   "history": [
     {
       "date": "2026-11-14",
@@ -246,6 +246,18 @@
   ],
   "events": [
     {
+      "time": "2026-12-13T12:32:09.953Z",
+      "type": "error",
+      "domain": "vortexinvestcapital.online",
+      "details": "page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "time": "2026-12-13T12:32:09.953Z",
+      "type": "error",
+      "domain": "partner.powerpire.com",
+      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
+    },
+    {
       "time": "2026-12-13T12:16:41.395Z",
       "type": "error",
       "domain": "vortexinvestcapital.online",
@@ -831,18 +843,6 @@
       "time": "2026-12-13T00:17:25.549Z",
       "type": "error",
       "domain": "partner.powerpire.com",
-      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
-    },
-    {
-      "time": "2026-12-13T00:17:25.549Z",
-      "type": "error",
-      "domain": "venosmarket.com",
-      "details": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://venosmarket.com/dashboard/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "time": "2026-12-13T00:02:39.746Z",
-      "type": "error",
-      "domain": "bitscrest.com",
       "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
     }
   ],
