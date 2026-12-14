@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-14T23:17:08.343Z",
+  "timestamp": "2026-12-14T23:36:17.791Z",
   "mode": "live",
   "manualCount": 0,
   "summary": {
     "total": 12,
     "ok": 0,
-    "noop": 5,
+    "noop": 9,
     "would_update": 0,
     "no_address_fields": 0,
-    "failed": 7
+    "failed": 3
   },
   "domains": [
     {
@@ -24,7 +24,7 @@
         "XRP"
       ],
       "error": null,
-      "durationMs": 2235
+      "durationMs": 1685
     },
     {
       "name": "business.bet",
@@ -38,7 +38,7 @@
         "XRP"
       ],
       "error": null,
-      "durationMs": 3792
+      "durationMs": 4965
     },
     {
       "name": "venosmarket.com",
@@ -53,7 +53,7 @@
         "USDT"
       ],
       "error": null,
-      "durationMs": 822
+      "durationMs": 870
     },
     {
       "name": "account.agencybroker.ca",
@@ -62,7 +62,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 10174
+      "durationMs": 11253
     },
     {
       "name": "partner.powerpire.com",
@@ -71,7 +71,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 10824
+      "durationMs": 10749
     },
     {
       "name": "vortexinvestcapital.online",
@@ -80,7 +80,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": "page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n",
-      "durationMs": 596
+      "durationMs": 515
     },
     {
       "name": "cypx.capital",
@@ -93,34 +93,44 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 2784
+      "durationMs": 2370
     },
     {
       "name": "novioncapital.app",
-      "status": "error",
-      "template": "unknown",
+      "status": "noop",
+      "template": "standard",
       "changes": {},
-      "skippedInactive": [],
-      "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 10208
+      "skippedInactive": [
+        "ETH",
+        "USDC",
+        "BNB"
+      ],
+      "error": null,
+      "durationMs": 1043
     },
     {
       "name": "vyrotrader.com",
-      "status": "error",
-      "template": "unknown",
+      "status": "noop",
+      "template": "standard",
       "changes": {},
-      "skippedInactive": [],
-      "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 10373
+      "skippedInactive": [
+        "USDC",
+        "BNB"
+      ],
+      "error": null,
+      "durationMs": 1104
     },
     {
       "name": "coinmatrfx.com",
-      "status": "error",
-      "template": "unknown",
+      "status": "noop",
+      "template": "standard",
       "changes": {},
-      "skippedInactive": [],
-      "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 10932
+      "skippedInactive": [
+        "USDC",
+        "BNB"
+      ],
+      "error": null,
+      "durationMs": 2543
     },
     {
       "name": "blocktellex.com",
@@ -134,16 +144,16 @@
         "USDT"
       ],
       "error": null,
-      "durationMs": 2255
+      "durationMs": 2179
     },
     {
       "name": "bitscrest.com",
-      "status": "error",
-      "template": "unknown",
+      "status": "noop",
+      "template": "standard",
       "changes": {},
       "skippedInactive": [],
-      "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 10197
+      "error": null,
+      "durationMs": 1864
     }
   ]
 }
