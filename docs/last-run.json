@@ -1,24 +1,32 @@
 {
-  "timestamp": "2026-12-27T09:32:16.745Z",
+  "timestamp": "2026-12-27T09:46:53.922Z",
   "mode": "live",
   "manualCount": 0,
   "summary": {
     "total": 12,
-    "ok": 2,
+    "ok": 3,
     "noop": 6,
     "would_update": 0,
     "no_address_fields": 0,
-    "failed": 4
+    "failed": 3
   },
   "domains": [
     {
       "name": "shreembank.com",
-      "status": "error",
-      "template": "unknown",
-      "changes": {},
-      "skippedInactive": [],
-      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://shreembank.com/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n",
-      "durationMs": 30440
+      "status": "ok",
+      "template": "standard",
+      "changes": {
+        "USDT": "TW1skYV12dJbmnQ5MMVgdch7sJUh8ixRwS"
+      },
+      "skippedInactive": [
+        "BTC",
+        "ETH",
+        "USDC",
+        "BNB",
+        "XRP"
+      ],
+      "error": null,
+      "durationMs": 7994
     },
     {
       "name": "business.bet",
@@ -32,7 +40,7 @@
         "XRP"
       ],
       "error": null,
-      "durationMs": 3569
+      "durationMs": 4901
     },
     {
       "name": "venosmarket.com",
@@ -47,7 +55,7 @@
         "USDT"
       ],
       "error": null,
-      "durationMs": 838
+      "durationMs": 885
     },
     {
       "name": "account.agencybroker.ca",
@@ -56,7 +64,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 10311
+      "durationMs": 10198
     },
     {
       "name": "partner.powerpire.com",
@@ -65,7 +73,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
-      "durationMs": 10609
+      "durationMs": 10817
     },
     {
       "name": "vortexinvestcapital.online",
@@ -74,7 +82,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": "page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n",
-      "durationMs": 447
+      "durationMs": 562
     },
     {
       "name": "cypx.capital",
@@ -87,7 +95,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 2477
+      "durationMs": 2774
     },
     {
       "name": "novioncapital.app",
@@ -100,7 +108,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 955
+      "durationMs": 688
     },
     {
       "name": "vyrotrader.com",
@@ -116,7 +124,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 2064
+      "durationMs": 1815
     },
     {
       "name": "coinmatrfx.com",
@@ -128,7 +136,7 @@
         "BNB"
       ],
       "error": null,
-      "durationMs": 2743
+      "durationMs": 3097
     },
     {
       "name": "blocktellex.com",
@@ -144,7 +152,7 @@
         "USDT"
       ],
       "error": null,
-      "durationMs": 4393
+      "durationMs": 4674
     },
     {
       "name": "bitscrest.com",
@@ -153,7 +161,7 @@
       "changes": {},
       "skippedInactive": [],
       "error": null,
-      "durationMs": 1451
+      "durationMs": 1294
     }
   ]
 }
