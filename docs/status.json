@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-28T16:47:51.349Z",
+  "lastRun": "2026-12-28T16:59:04.640Z",
   "lastSuccess": "2026-12-01T14:48:19+00:00",
-  "lastFailure": "2026-12-28T16:47:51.349Z",
+  "lastFailure": "2026-12-28T16:59:04.640Z",
   "history": [
     {
       "date": "2026-11-29",
@@ -237,14 +237,32 @@
     },
     {
       "date": "2026-12-28",
-      "ok": 2,
-      "noop": 6,
-      "failed": 4,
+      "ok": 0,
+      "noop": 9,
+      "failed": 3,
       "total": 12,
-      "fixedCount": 2
+      "fixedCount": 0
     }
   ],
   "events": [
+    {
+      "time": "2026-12-28T16:59:04.640Z",
+      "type": "error",
+      "domain": "vortexinvestcapital.online",
+      "details": "page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "time": "2026-12-28T16:59:04.640Z",
+      "type": "error",
+      "domain": "partner.powerpire.com",
+      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
+    },
+    {
+      "time": "2026-12-28T16:59:04.640Z",
+      "type": "error",
+      "domain": "account.agencybroker.ca",
+      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
+    },
     {
       "time": "2026-12-28T16:47:51.349Z",
       "type": "change",
@@ -826,24 +844,6 @@
       "type": "change",
       "domain": "blocktellex.com",
       "details": "Fixed: BTC"
-    },
-    {
-      "time": "2026-12-28T12:31:46.737Z",
-      "type": "change",
-      "domain": "vyrotrader.com",
-      "details": "Fixed: BTC, ETH, USDT"
-    },
-    {
-      "time": "2026-12-28T12:31:46.737Z",
-      "type": "error",
-      "domain": "vortexinvestcapital.online",
-      "details": "page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "time": "2026-12-28T12:31:46.737Z",
-      "type": "error",
-      "domain": "partner.powerpire.com",
-      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
     }
   ],
   "domainStats": {
