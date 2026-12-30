@@ -1,1 +1,167 @@
-{"timestamp":"2026-12-30T13:25:33+00:00","summary":{"total":0,"ok":0,"noop":0,"failed":0},"domains":[]}
+{
+  "timestamp": "2026-12-30T13:27:30.681Z",
+  "mode": "live",
+  "manualCount": 0,
+  "summary": {
+    "total": 12,
+    "ok": 3,
+    "noop": 6,
+    "would_update": 0,
+    "no_address_fields": 0,
+    "failed": 3
+  },
+  "domains": [
+    {
+      "name": "shreembank.com",
+      "status": "ok",
+      "template": "standard",
+      "changes": {
+        "USDT": "TW1skYV12dJbmnQ5MMVgdch7sJUh8ixRwS"
+      },
+      "skippedInactive": [
+        "BTC",
+        "ETH",
+        "USDC",
+        "BNB",
+        "XRP"
+      ],
+      "error": null,
+      "durationMs": 2897
+    },
+    {
+      "name": "business.bet",
+      "status": "noop",
+      "template": "standard",
+      "changes": {},
+      "skippedInactive": [
+        "BTC",
+        "ETH",
+        "BNB",
+        "XRP"
+      ],
+      "error": null,
+      "durationMs": 3273
+    },
+    {
+      "name": "venosmarket.com",
+      "status": "noop",
+      "template": "standard",
+      "changes": {},
+      "skippedInactive": [
+        "BTC",
+        "ETH",
+        "USDC",
+        "BNB",
+        "USDT"
+      ],
+      "error": null,
+      "durationMs": 1059
+    },
+    {
+      "name": "account.agencybroker.ca",
+      "status": "error",
+      "template": "unknown",
+      "changes": {},
+      "skippedInactive": [],
+      "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
+      "durationMs": 10287
+    },
+    {
+      "name": "partner.powerpire.com",
+      "status": "error",
+      "template": "unknown",
+      "changes": {},
+      "skippedInactive": [],
+      "error": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n",
+      "durationMs": 10694
+    },
+    {
+      "name": "vortexinvestcapital.online",
+      "status": "error",
+      "template": "unknown",
+      "changes": {},
+      "skippedInactive": [],
+      "error": "page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n",
+      "durationMs": 513
+    },
+    {
+      "name": "cypx.capital",
+      "status": "noop",
+      "template": "multinet",
+      "changes": {},
+      "skippedInactive": [
+        "ETH",
+        "USDC",
+        "BNB"
+      ],
+      "error": null,
+      "durationMs": 6466
+    },
+    {
+      "name": "novioncapital.app",
+      "status": "noop",
+      "template": "standard",
+      "changes": {},
+      "skippedInactive": [
+        "ETH",
+        "USDC",
+        "BNB"
+      ],
+      "error": null,
+      "durationMs": 967
+    },
+    {
+      "name": "vyrotrader.com",
+      "status": "ok",
+      "template": "standard",
+      "changes": {
+        "BTC": "bc1qjtdvx90dkt72zpwq5a86tpgh4tg6vhhcc7z7k6",
+        "ETH": "0x7871f15E8E01D2c27b9e2f3db6549A15a3f2f3AB",
+        "USDT": "TW1skYV12dJbmnQ5MMVgdch7sJUh8ixRwS"
+      },
+      "skippedInactive": [
+        "USDC",
+        "BNB"
+      ],
+      "error": null,
+      "durationMs": 1609
+    },
+    {
+      "name": "coinmatrfx.com",
+      "status": "noop",
+      "template": "standard",
+      "changes": {},
+      "skippedInactive": [
+        "USDC",
+        "BNB"
+      ],
+      "error": null,
+      "durationMs": 2218
+    },
+    {
+      "name": "blocktellex.com",
+      "status": "ok",
+      "template": "standard",
+      "changes": {
+        "BTC": "bc1qjtdvx90dkt72zpwq5a86tpgh4tg6vhhcc7z7k6"
+      },
+      "skippedInactive": [
+        "ETH",
+        "USDC",
+        "BNB",
+        "USDT"
+      ],
+      "error": null,
+      "durationMs": 2702
+    },
+    {
+      "name": "bitscrest.com",
+      "status": "noop",
+      "template": "standard",
+      "changes": {},
+      "skippedInactive": [],
+      "error": null,
+      "durationMs": 1522
+    }
+  ]
+}
