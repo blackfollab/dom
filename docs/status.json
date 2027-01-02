@@ -1,7 +1,7 @@
 {
-  "lastRun": "2027-01-02T08:47:16.901Z",
+  "lastRun": "2027-01-02T09:02:38.373Z",
   "lastSuccess": "2026-12-01T14:48:19+00:00",
-  "lastFailure": "2027-01-02T08:47:16.901Z",
+  "lastFailure": "2027-01-02T09:02:38.373Z",
   "history": [
     {
       "date": "2026-12-04",
@@ -246,6 +246,48 @@
   ],
   "events": [
     {
+      "time": "2027-01-02T09:02:38.373Z",
+      "type": "error",
+      "domain": "blocktellex.com",
+      "details": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://login.blocktellex.com/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://login.blocktellex.com/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "time": "2027-01-02T09:02:38.373Z",
+      "type": "change",
+      "domain": "vyrotrader.com",
+      "details": "Fixed: BTC, ETH, USDT"
+    },
+    {
+      "time": "2027-01-02T09:02:38.373Z",
+      "type": "error",
+      "domain": "vortexinvestcapital.online",
+      "details": "page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "time": "2027-01-02T09:02:38.373Z",
+      "type": "error",
+      "domain": "partner.powerpire.com",
+      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
+    },
+    {
+      "time": "2027-01-02T09:02:38.373Z",
+      "type": "error",
+      "domain": "account.agencybroker.ca",
+      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
+    },
+    {
+      "time": "2027-01-02T09:02:38.373Z",
+      "type": "error",
+      "domain": "venosmarket.com",
+      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
+    },
+    {
+      "time": "2027-01-02T09:02:38.373Z",
+      "type": "change",
+      "domain": "shreembank.com",
+      "details": "Fixed: USDT"
+    },
+    {
       "time": "2027-01-02T08:47:16.901Z",
       "type": "error",
       "domain": "blocktellex.com",
@@ -799,48 +841,6 @@
     },
     {
       "time": "2027-01-02T05:32:41.181Z",
-      "type": "change",
-      "domain": "vyrotrader.com",
-      "details": "Fixed: BTC, ETH, USDT"
-    },
-    {
-      "time": "2027-01-02T05:32:41.181Z",
-      "type": "error",
-      "domain": "vortexinvestcapital.online",
-      "details": "page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\nCall log:\n  - navigating to \"https://vortexinvestcapital.online/en/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "time": "2027-01-02T05:32:41.181Z",
-      "type": "error",
-      "domain": "partner.powerpire.com",
-      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
-    },
-    {
-      "time": "2027-01-02T05:32:41.181Z",
-      "type": "error",
-      "domain": "account.agencybroker.ca",
-      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
-    },
-    {
-      "time": "2027-01-02T05:32:41.181Z",
-      "type": "error",
-      "domain": "venosmarket.com",
-      "details": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
-    },
-    {
-      "time": "2027-01-02T05:32:41.181Z",
-      "type": "change",
-      "domain": "shreembank.com",
-      "details": "Fixed: USDT"
-    },
-    {
-      "time": "2027-01-02T05:24:37.134Z",
-      "type": "error",
-      "domain": "blocktellex.com",
-      "details": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://login.blocktellex.com/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "time": "2027-01-02T05:24:37.134Z",
       "type": "change",
       "domain": "vyrotrader.com",
       "details": "Fixed: BTC, ETH, USDT"
@@ -848,8 +848,8 @@
   ],
   "domainStats": {
     "shreembank.com": {
-      "totalChanges": 639,
-      "lastChanged": "2027-01-02T08:47:16.901Z",
+      "totalChanges": 640,
+      "lastChanged": "2027-01-02T09:02:38.373Z",
       "lastError": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://shreembank.com/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
     },
     "business.bet": {
@@ -893,8 +893,8 @@
       "lastError": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://novioncapital.app/public/admin/settings/gateway/payment-method/crypto-wallet\", waiting until \"domcontentloaded\"\n"
     },
     "vyrotrader.com": {
-      "totalChanges": 2455,
-      "lastChanged": "2027-01-02T08:47:16.901Z",
+      "totalChanges": 2458,
+      "lastChanged": "2027-01-02T09:02:38.373Z",
       "lastError": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator('form[action*=\"crypto-wallet\"]') to be visible\n"
     },
     "coinmatrfx.com": {
